@@ -16,4 +16,6 @@ jobs:
         with:
           fetch-depth: '0'
       - name: Commitsar check
-        uses: docker://aevea/commitsar:1.0.3
+        uses: webiny/action-conventional-commits@v1.4.2
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
